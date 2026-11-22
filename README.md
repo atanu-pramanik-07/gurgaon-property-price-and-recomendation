@@ -16,9 +16,19 @@
 
 ---
 
+## 🎬 Live Demo
+
+> ▶️ **A ~70-second walkthrough:** predicting a price, searching by locality and radius, and finding similar societies.
+
+PASTE-YOUR-VIDEO-LINK-HERE
+
+📥 Can't see the player? [**Open or download the demo video**](/demo.mp4)
+
+---
+
 ## 📌 Quick Navigation
 
-[Overview](#-overview) · [Results](#-results-at-a-glance) · [Features](#-features) · [Pipeline](#-project-pipeline) · [Model Comparison](#-model-comparison) · [Recommender](#-recommendation-system) · [API](#-api-endpoints) · [Run Locally](#-run-it-locally) · [Structure](#-project-structure) · [Tech Stack](#-tech-stack)
+[Demo](#-live-demo) · [Overview](#-overview) · [Results](#-results-at-a-glance) · [Features](#-features) · [Pipeline](#-project-pipeline) · [Model Comparison](#-model-comparison) · [Recommender](#-recommendation-system) · [API](#-api-endpoints) · [Run Locally](#-run-it-locally) · [Structure](#-project-structure) · [Tech Stack](#-tech-stack)
 
 ---
 
@@ -280,6 +290,10 @@ Open **http://127.0.0.1:8000** for the app and **http://127.0.0.1:8000/docs** fo
 ```text
 ├── main.py                          # FastAPI app (API + static UI)
 ├── requirements.txt
+├── docs/
+│   └── demo/
+│       ├── demo.mp4                 # demo video (shown at the top of this README)
+│       └── thumbnail.png            # preview image for the video
 ├── static/
 │   ├── index.html                   # UI (2 tabs: Price Prediction, Recommendation)
 │   ├── style.css
