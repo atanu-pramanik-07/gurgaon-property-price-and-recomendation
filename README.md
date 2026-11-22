@@ -22,8 +22,7 @@
 
 
 
-📥 Can't see the player? [**Open the demo video**](https://github.com/atanu-pramanik-07/gurgaon-property-price-and-recomendation/blob/main/docs/demo/demo.mp4)
-
+![Demo of the Gurgaon Property Predictor](docs/demo.gif)
 ---
 
 ## 📌 Quick Navigation
