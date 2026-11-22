@@ -20,9 +20,9 @@
 
 > ▶️ **A ~70-second walkthrough:** predicting a price, searching by locality and radius, and finding similar societies.
 
-PASTE-YOUR-VIDEO-LINK-HERE
+<video src="https://github.com/atanu-pramanik-07/gurgaon-property-price-and-recomendation/raw/main/demo.mp4" controls muted width="100%"></video>
 
-📥 Can't see the player? [**Open or download the demo video**](/demo.mp4)
+📥 Can't see the player? [**Open the demo video**](https://github.com/atanu-pramanik-07/gurgaon-property-price-and-recomendation/blob/main/demo.mp4)
 
 ---
 
