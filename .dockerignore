@@ -1,0 +1,23 @@
+**/__pycache__/
+*.pyc
+*.pyo
+*.ipynb
+*.zip
+.ipynb_checkpoints/
+.git/
+.gitignore
+.gitattributes
+.venv/
+myenv/
+README.md
+
+# Non-runtime project folders
+Data/
+Data Cleaning Notebooks/
+docs/
+EDA Notebook/
+Feature Engineering/
+Feature Selection/
+Missing Value Imputation/
+Model Training/
+Outlier Treatment/

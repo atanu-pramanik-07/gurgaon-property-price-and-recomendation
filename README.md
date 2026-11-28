@@ -9,6 +9,7 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-337AB7)
 ![Optuna](https://img.shields.io/badge/Optuna-tuning-4C72B0)
+![Docker](https://img.shields.io/badge/Docker-atanu7735%2Fgurgaon--property--app-2496ED?logo=docker&logoColor=white)
 ![R² Score](https://img.shields.io/badge/R²-0.91-brightgreen)
 ![MAE](https://img.shields.io/badge/MAE-₹0.45%20Cr-blue)
 
@@ -27,7 +28,7 @@
 
 ## 📌 Quick Navigation
 
-[Demo](#-live-demo) · [Overview](#-overview) · [Results](#-results-at-a-glance) · [Features](#-features) · [Pipeline](#-project-pipeline) · [Model Comparison](#-model-comparison) · [Recommender](#-recommendation-system) · [API](#-api-endpoints) · [Run Locally](#-run-it-locally) · [Structure](#-project-structure) · [Tech Stack](#-tech-stack)
+[Demo](#-live-demo) · [Overview](#-overview) · [Results](#-results-at-a-glance) · [Features](#-features) · [Pipeline](#-project-pipeline) · [Model Comparison](#-model-comparison) · [Recommender](#-recommendation-system) · [API](#-api-endpoints) · [Docker](#-run-with-docker) · [Run Locally](#-run-it-locally) · [Structure](#-project-structure) · [Tech Stack](#-tech-stack)
 
 ---
 
@@ -75,6 +76,7 @@ Everything is served through a **FastAPI backend** and a clean **light-theme web
 - 🖼️ Photo and "See Property" link for each of the **635 societies**
 - ⚡ FastAPI with **Pydantic validation**, so bad inputs are rejected with clear errors
 - 📖 Auto-generated **Swagger docs** at `/docs`
+- 🐳 **Docker image** available for one-command setup
 
 ---
 
@@ -254,7 +256,27 @@ The model predicts about **₹ 3.61 Cr** for this property, and the API returns 
 
 ---
 
+## 🐳 Run with Docker
+
+The quickest way to try the app: no Python setup needed, just Docker.
+
+```bash
+# 1. Pull the image from Docker Hub
+docker pull atanu7735/gurgaon-property-app
+
+# 2. Run the container
+docker run -p 8000:8000 atanu7735/gurgaon-property-app
+```
+
+Then open **http://127.0.0.1:8000** for the app and **http://127.0.0.1:8000/docs** for the Swagger UI.
+
+🔗 **Docker Hub:** [atanu7735/gurgaon-property-app](https://hub.docker.com/r/atanu7735/gurgaon-property-app)
+
+---
+
 ## 🚀 Run It Locally
+
+> 💡 Prefer not to set up Python? Use the [Docker image](#-run-with-docker) instead.
 
 ```bash
 # 1. Clone
@@ -330,6 +352,7 @@ Open **http://127.0.0.1:8000** for the app and **http://127.0.0.1:8000/docs** fo
 | Backend | FastAPI, Pydantic, Uvicorn |
 | Frontend | HTML, CSS, JavaScript |
 | Visualisation | Matplotlib, Seaborn |
+| Deployment | Docker |
 
 ---
 
@@ -345,6 +368,6 @@ Open **http://127.0.0.1:8000** for the app and **http://127.0.0.1:8000/docs** fo
 ## 👤 Author
 
 **Your Name**
-[LinkedIn](https://linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username) · your.email@example.com
+[LinkedIn](https://www.linkedin.com/in/atanu-pramanik-9173762b2/) · [GitHub](https://github.com/atanu-pramanik-07) · pramanikatanu2004@gmail.com
 
 ⭐ If you like this project, please give it a star!
